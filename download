@@ -1,0 +1,8 @@
+*.pt
+*.mp4
+dataset/
+runs/
+__pycache__/
+*.pyc
+venv/
+.env
